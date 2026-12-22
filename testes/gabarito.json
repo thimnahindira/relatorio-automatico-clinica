@@ -1,0 +1,18 @@
+{
+  "2026-10": {
+    "realizados": 274,
+    "faltas": 34,
+    "cancelados": 14,
+    "recebido": 40760,
+    "a_cobrar": 2520,
+    "despesas": 31988
+  },
+  "2026-11": {
+    "realizados": 271,
+    "faltas": 33,
+    "cancelados": 14,
+    "recebido": 39660,
+    "a_cobrar": 3000,
+    "despesas": 32021
+  }
+}

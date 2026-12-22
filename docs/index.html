@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Relatório de novembro de 2026 | Clínica Vila Serena (clínica fictícia)</title>
+<meta name="description" content="Projeto de demonstração: planilhas soltas que viram um relatório mensal pronto.">
+<style>
+:root{color-scheme:light;--plano:#f9f9f9;--sup:#fff;--tinta:#191919;--tinta2:#666;--grade:#e7e7e7;--borda:rgba(11,11,11,.1);--serie:#257de0;--bom:#006c10;--ruim:#b42324}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--plano:#0b0b0b;--sup:#191919;--tinta:#efefef;--tinta2:#9c9c9c;--grade:#303030;--borda:rgba(255,255,255,.1);--serie:#338ced;--bom:#53c556;--ruim:#f08a8a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--plano);color:var(--tinta);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:960px;margin:auto;padding:32px 20px 48px}
+h1{font-size:28px;line-height:1.2;margin:0}h2{font-size:17px;margin:0 0 10px}
+.sub{color:var(--tinta2);margin:4px 0 22px}
+.grade{display:grid;gap:16px;margin-bottom:16px}.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:1fr 1fr}
+.cartao{background:var(--sup);border:1px solid var(--borda);border-radius:12px;padding:20px;min-width:0}
+.num{font-size:34px;font-weight:650;line-height:1.2}.rot,.delta{font-size:14px;color:var(--tinta2)}
+.bom{color:var(--bom)}.ruim{color:var(--ruim)}
+.cartao p{margin:0}ul{margin:0;padding-left:20px}li{margin:6px 0}
+.barra{display:grid;grid-template-columns:150px 1fr;gap:12px;align-items:center;padding:6px 0;font-size:14px}
+.barra div{display:flex;align-items:center;gap:8px}.barra i{height:18px;background:var(--serie);border-radius:0 4px 4px 0;min-width:2px;flex:none}.barra b{font-weight:600;white-space:nowrap}
+.rolagem{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--grade);white-space:nowrap}.d{text-align:right;font-variant-numeric:tabular-nums}
+footer{color:var(--tinta2);font-size:14px;margin-top:24px}
+@media(max-width:700px){.g3,.g2{grid-template-columns:minmax(0,1fr)}.barra{grid-template-columns:120px 1fr}}
+@media print{body{background:#fff}.cartao{break-inside:avoid}tr{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main>
+  <h1>Relatório de novembro de 2026</h1>
+  <p class="sub">Clínica Vila Serena (clínica fictícia). Montado automaticamente a partir de 5 planilhas.</p>
+  <div class="grade g3">
+    <div class="cartao"><div class="rot">Recebido</div><div class="num">R$ 39.660</div><div class="delta"><b class="ruim">▼ 3%</b> em relação a outubro</div></div>
+    <div class="cartao"><div class="rot">Despesas</div><div class="num">R$ 32.021</div><div class="delta">Praticamente igual a outubro</div></div>
+    <div class="cartao"><div class="rot">Resultado do mês</div><div class="num">R$ 7.639</div><div class="delta"><b class="ruim">▼ 13%</b> em relação a outubro</div></div>
+  </div>
+  <div class="cartao grade"><div><h2>O que pede atenção</h2><ul>
+    <li><b>R$ 3.000 a cobrar.</b> 19 atendimentos foram realizados e não têm pagamento registrado.</li>
+    <li><b>33 faltas no mês (11%).</b> São R$ 5.100 em horários que ficaram vazios.</li>
+    <li><b>O dia com mais faltas foi segunda, com 10.</b> Vale confirmar esses horários na véspera.</li>
+  </ul></div></div>
+  <div class="grade g2">
+    <div class="cartao"><h2>Recebido por área</h2><div class="barra"><span>Fisioterapia</span><div><i style="width:calc((100% - 90px) * 1.000)"></i><b>R$ 14.140</b></div></div><div class="barra"><span>Psicologia</span><div><i style="width:calc((100% - 90px) * 0.939)"></i><b>R$ 13.280</b></div></div><div class="barra"><span>Nutrição</span><div><i style="width:calc((100% - 90px) * 0.866)"></i><b>R$ 12.240</b></div></div></div>
+    <div class="cartao"><h2>Para onde foi o dinheiro</h2><div class="barra"><span>Repasse à equipe</span><div><i style="width:calc((100% - 90px) * 1.000)"></i><b>R$ 18.400</b></div></div><div class="barra"><span>Aluguel</span><div><i style="width:calc((100% - 90px) * 0.337)"></i><b>R$ 6.200</b></div></div><div class="barra"><span>Recepção</span><div><i style="width:calc((100% - 90px) * 0.212)"></i><b>R$ 3.900</b></div></div><div class="barra"><span>Material de consumo</span><div><i style="width:calc((100% - 90px) * 0.050)"></i><b>R$ 913</b></div></div><div class="barra"><span>Divulgação</span><div><i style="width:calc((100% - 90px) * 0.047)"></i><b>R$ 864</b></div></div><div class="barra"><span>Energia e água</span><div><i style="width:calc((100% - 90px) * 0.042)"></i><b>R$ 775</b></div></div><div class="barra"><span>Contabilidade</span><div><i style="width:calc((100% - 90px) * 0.039)"></i><b>R$ 720</b></div></div><div class="barra"><span>Internet e telefone</span><div><i style="width:calc((100% - 90px) * 0.014)"></i><b>R$ 249</b></div></div></div>
+  </div>
+  <div class="cartao"><h2>Lista para cobrar</h2><div class="rolagem"><table>
+    <tr><th>Atendimento</th><th>Data</th><th>Área</th><th>Paciente</th><th class="d">Em aberto</th></tr><tr><td>5331</td><td>03/11</td><td>Fisioterapia</td><td>P138</td><td class="d">R$ 140,00</td></tr><tr><td>5466</td><td>05/11</td><td>Nutrição</td><td>P027</td><td class="d">R$ 180,00</td></tr><tr><td>5354</td><td>06/11</td><td>Fisioterapia</td><td>P005</td><td class="d">R$ 140,00</td></tr><tr><td>5559</td><td>06/11</td><td>Psicologia</td><td>P052</td><td class="d">R$ 160,00</td></tr><tr><td>5357</td><td>09/11</td><td>Fisioterapia</td><td>P050</td><td class="d">R$ 140,00</td></tr><tr><td>5475</td><td>09/11</td><td>Nutrição</td><td>P070</td><td class="d">R$ 180,00</td></tr><tr><td>5372</td><td>11/11</td><td>Fisioterapia</td><td>P049</td><td class="d">R$ 140,00</td></tr><tr><td>5480</td><td>11/11</td><td>Nutrição</td><td>P034</td><td class="d">R$ 180,00</td></tr><tr><td>5377</td><td>12/11</td><td>Fisioterapia</td><td>P123</td><td class="d">R$ 140,00</td></tr><tr><td>5576</td><td>12/11</td><td>Psicologia</td><td>P136</td><td class="d">R$ 160,00</td></tr><tr><td>5579</td><td>12/11</td><td>Psicologia</td><td>P105</td><td class="d">R$ 160,00</td></tr><tr><td>5394</td><td>17/11</td><td>Fisioterapia</td><td>P015</td><td class="d">R$ 140,00</td></tr><tr><td>5499</td><td>18/11</td><td>Nutrição</td><td>P094</td><td class="d">R$ 180,00</td></tr><tr><td>5418</td><td>23/11</td><td>Fisioterapia</td><td>P121</td><td class="d">R$ 140,00</td></tr><tr><td>5621</td><td>24/11</td><td>Psicologia</td><td>P102</td><td class="d">R$ 160,00</td></tr><tr><td>5622</td><td>25/11</td><td>Psicologia</td><td>P022</td><td class="d">R$ 160,00</td></tr><tr><td>5626</td><td>25/11</td><td>Psicologia</td><td>P043</td><td class="d">R$ 160,00</td></tr><tr><td>5527</td><td>26/11</td><td>Nutrição</td><td>P061</td><td class="d">R$ 180,00</td></tr><tr><td>5631</td><td>27/11</td><td>Psicologia</td><td>P100</td><td class="d">R$ 160,00</td></tr>
+  </table></div></div>
+  <footer>Projeto de demonstração. A clínica, os atendimentos e os valores são inventados. Os pacientes aparecem só por código.</footer>
+</main>
+</body>
+</html>
